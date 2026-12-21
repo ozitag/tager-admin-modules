@@ -2303,18 +2303,18 @@ __metadata:
   linkType: hard
 
 "@rollup/pluginutils@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "@rollup/pluginutils@npm:5.5.1"
+  version: 5.6.1
+  resolution: "@rollup/pluginutils@npm:5.6.1"
   dependencies:
     "@types/estree": ^1.0.0
     estree-walker: ^2.0.2
-    picomatch: ^4.0.2
+    picomatch: ^4.0.4
   peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 1ab3e804cec3cb177fad11977d74b1eab17a6166d6e96657b301c051e3edd959d94255f6609441bf9b47b52c264be4bd80deb6ab01db7e0b4c2c48a923e4a67a
+  checksum: c1eedf99a14a688fbc565d6e646336fdcc5c54dff02d076b9b6700272d185c2413d0b54cfca0b22feeca76d632e724f416fc939fa54cfc3df2db3f6d56927c0a
   languageName: node
   linkType: hard
 
@@ -9775,7 +9775,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"picomatch@npm:^4.0.2, picomatch@npm:^4.0.3, picomatch@npm:^4.0.4, picomatch@npm:^4.0.7":
+"picomatch@npm:^4.0.3, picomatch@npm:^4.0.4, picomatch@npm:^4.0.7":
   version: 4.0.7
   resolution: "picomatch@npm:4.0.7"
   checksum: a97edd7659fc7f39769734bcacd8e9c2f8711d0c30f0caf143577c4d59b3338e17e884ead92805701c71d54040067909e8d3dd45ed814fc8af154ca747fb06a4
